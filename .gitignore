@@ -1,3 +1,6 @@
 node_modules
 .env
-build
+build**/.env
+**/.env
+favorites.json
+favorites-test.json
